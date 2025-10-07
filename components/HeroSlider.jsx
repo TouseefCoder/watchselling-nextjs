@@ -140,7 +140,7 @@ export default function MyCarousel() {
             <h3 className="text-[24px] block sm:hidden absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 lg:text-[40px] font-medium text-center mb-[10px] uppercase text-[#ffffff]">
               special offers
             </h3>
-            <div className="max-w-[455px] w-full mx-auto mb-[25px] sm:mb-0 relative sm:absolute sm:top-1/2 p-5 sm:lg:left-[21%] md:left-[4%] sm:-translate-y-1/2">
+            <div className="max-w-[455px] w-full mx-auto mb-[25px] sm:mb-0 relative sm:absolute sm:top-1/2 p-5 sm:left-1/2 sm:-translate-x-1/2 sm:-translate-y-1/2">
               <h3 className="text-[24px] hidden sm:block lg:text-[40px] font-medium text-center mb-[10px] uppercase text-[#ffffff]">
                 special offers
               </h3>

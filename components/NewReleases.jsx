@@ -121,7 +121,7 @@ const NewReleases = () => {
     ],
   };
   return (
-    <div className="max-w-[1890px] lg:px-[60px] pt-[40px] mb-[60px] pl-[20px] pr-[20px] w-full h-full">
+    <div className="max-w-[1890px] lg:px-[60px] pt-[40px] mb-[60px] mx-auto pl-[20px] pr-[20px] w-full h-full">
       <h3 className="text-[24px] text-[#0f0f0f] font-medium mb-[15px] text-center uppercase">
         new releases
       </h3>
