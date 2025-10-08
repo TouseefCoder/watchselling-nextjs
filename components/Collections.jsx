@@ -6,7 +6,7 @@ import Responsive from "./CollectionSlider";
 const Collections = () => {
   return (
     <>
-      <div className="max-w-[1890px] lg:px-[60px] pl-[20px] pt-[40px] mb-[60px] pr-[20px] w-full h-full flex items-center">
+      <div className="max-w-[1890px] lg:px-[60px] pl-[20px] pt-[40px] mb-[60px] pr-[20px] w-full h-full flex items-center mx-auto">
         <div className="flex justify-between flex-wrap w-full">
           <div className="w-[100%] lg:w-[33.33%] mb-[20px] mb:0 text-center md:text-left pt-0 pb-0 pl-0 pr-[10px] lg:pt-[62px] lg:pr-[100px] lg:pl-[10px]">
             <h1 className="font-medium text-[24px] text-center lg:text-left text-[#0f0f0f] uppercase mb-[12px]">

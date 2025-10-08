@@ -69,7 +69,9 @@ const NewReleases = () => {
           transform: "translateX(-50%)",
         }}
       >
-        <ul className=" flex justify-center space-x-2 m-0 p-0">{dots}</ul>
+        <ul className="flex sm:hidden justify-center space-x-2 m-0 p-0">
+          {dots}
+        </ul>
       </div>
     ),
     customPaging: (i) => (

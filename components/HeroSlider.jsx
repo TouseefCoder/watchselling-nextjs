@@ -1,5 +1,5 @@
 "use client";
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
@@ -39,8 +39,22 @@ function PrevArrow({ onClick }) {
 
 export default function MyCarousel() {
   const [activeIndex, setActiveIndex] = useState(0);
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 10) {
+        setScrolled(true);
+      } else {
+        setScrolled(false);
+      }
+    });
+    return () => {
+      window.removeEventListener("scroll", () => {});
+    };
+  }, []);
   const settings = {
-    autoplay: true,
+    // autoplay: true,
     autoplaySpeed: 3000,
     adaptiveHeight: true,
     dots: true,
@@ -77,6 +91,83 @@ export default function MyCarousel() {
   return (
     <>
       <div className="relative group">
+        {!scrolled && (
+          <div className="flex h-[55px] bg-[rgba(0,0,0,0.5)] absolute top-[50px] lg:top-[160px] xl:top-[70px] z-10 w-full items-center justify-center text-[#ffffff]">
+            <ul className="hidden lg:flex justify-center items-center flex-wrap w-full gap-x-10 gap-y-[10px] text-[15px] font-medium">
+              <li className="">
+                <Link
+                  className={`font-medium uppercase text-[12px] text-white tracking-widest`}
+                  href="/"
+                >
+                  New Releases
+                </Link>
+              </li>
+
+              <li>
+                <Link
+                  className={`font-medium uppercase text-[12px] text-white tracking-widest`}
+                  href="/"
+                >
+                  mens
+                </Link>
+              </li>
+
+              <li>
+                <Link
+                  className={`font-medium uppercase text-[12px] text-white tracking-widest`}
+                  href="/"
+                >
+                  womens
+                </Link>
+              </li>
+
+              <li>
+                <Link
+                  className={`font-medium uppercase text-[12px] text-white tracking-widest`}
+                  href="/"
+                >
+                  Jewelery
+                </Link>
+              </li>
+
+              <li>
+                <Link
+                  className={`font-medium uppercase text-[12px] text-white tracking-widest`}
+                  href="/"
+                >
+                  accessories
+                </Link>
+              </li>
+
+              <li>
+                <Link
+                  className={`font-medium uppercase text-[12px] text-white tracking-widest`}
+                  href="/"
+                >
+                  blog
+                </Link>
+              </li>
+
+              <li>
+                <Link
+                  className={`font-medium uppercase text-[12px] text-white tracking-widest`}
+                  href="/"
+                >
+                  demo
+                </Link>
+              </li>
+
+              <li>
+                <Link
+                  className={`font-medium uppercase text-[12px] text-white tracking-widest`}
+                  href="/"
+                >
+                  my theme
+                </Link>
+              </li>
+            </ul>
+          </div>
+        )}
         <Slider {...settings}>
           <div className="">
             <Image
@@ -107,6 +198,32 @@ export default function MyCarousel() {
           <div className="">
             <Image
               src="/images/hero-slider/slider2.jpg"
+              alt="Slide 1"
+              height={600}
+              width={1920}
+              className="w-full object-cover"
+            />
+            <h3 className="text-[24px] block sm:hidden absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 lg:text-[40px] font-medium text-center mb-[10px] uppercase text-[#ffffff]">
+              milancelos
+            </h3>
+            <div className="max-w-[455px] w-full mx-auto h-[174px] relative sm:absolute sm:top-1/2 p-5 sm:lg:left-[21%] md:left-[4%] sm:-translate-y-1/2">
+              <h3 className="text-[24px] hidden sm:block lg:text-[40px] font-medium text-center mb-[10px] uppercase text-[#ffffff]">
+                milancelos
+              </h3>
+              <p className="text-[12px] lg:text-[14px] font-normal leading-[22px] mb-[18px] text-center text-[#000000] sm:text-[#ffffff]">
+                Quisquemos sodales suscipit tortor ditaemcos milancelos
+                condimentum de cosmo lacus meleifend blanditios.
+              </p>
+              <div className="w-full flex justify-center">
+                <button className="w-[240px] text-center h-[40px] text-[14px] cursor-pointer hover:bg-[#000000] bg-[#000000] sm:bg-transparent text-white font-[500] border border-white uppercase">
+                  shop this collection
+                </button>
+              </div>
+            </div>
+          </div>
+          {/* <div className="relative">
+            <Image
+              src="/images/hero-slider/slider3.jpg"
               alt="Slide 2"
               height={600}
               width={1920}
@@ -128,7 +245,7 @@ export default function MyCarousel() {
                 </button>
               </div>
             </div>
-          </div>
+          </div> */}
           <div className="">
             <Image
               src="/images/hero-slider/slider3.jpg"
