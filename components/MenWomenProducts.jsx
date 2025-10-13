@@ -15,7 +15,7 @@ const MenWomenProducts = () => {
             width={644}
             className="w-full h-full object-covertransition-transform duration-500 hover:scale-110"
           />
-          <div className="absolute top-0 left-0 h-auto w-full p-[70px] text-[#fff]">
+          <div className="absolute top-0 left-0 h-full w-full sm:block flex justify-center items-center flex-col p-[50px] sm:p-[70px] text-[#fff]">
             <h1 className="uppercase  mb-[40px] tracking-[.05rem] text-[30px] font-medium">
               womens watches
             </h1>
@@ -37,7 +37,7 @@ const MenWomenProducts = () => {
             width={644}
             className="w-full h-full object-covertransition-transform duration-500 hover:scale-110"
           />
-          <div className="absolute top-0 left-0 h-auto w-full p-[70px] text-[#fff]">
+          <div className="absolute top-0 left-0 h-full w-full sm:block flex justify-center items-center flex-col p-[50px] sm:p-[70px]  text-[#fff]">
             <h1 className="uppercase  mb-[40px] text-right tracking-[.05rem] text-[30px] font-medium">
               mens watches
             </h1>

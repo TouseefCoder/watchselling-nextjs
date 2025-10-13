@@ -34,16 +34,18 @@ const Navbar = () => {
     <>
       <div
         id="topNav"
-        className={`flex flex-col fixed top-0 z-50 xl:h-[70px] ${
-          scrolled ? "xl:h-[116px]" : "xl:h-[70px]"
-        } h-[50px] border-box w-full flex items-center justify-center text-[#ffffff] bg-[#0f0f0f] xl:bg-${
+        className={`flex flex-col fixed top-0 z-50 border-box w-full items-center justify-center text-[#ffffff] bg-[#0f0f0f] xl:bg-${
           scrolled
             ? "bg-[#0f0f0f] xl:bg-[#0f0f0f]"
             : "bg-[#0f0f0f] xl:bg-transparent"
         }
         `}
       >
-        <div className="max-w-[1890px] lg:px-[60px] pl-[20px] pr-[20px] w-full h-full flex items-center text-white">
+        <div
+          className={`max-w-[1890px] lg:px-[60px] pl-[20px] pr-[20px]  xl:h-[70px] h-[50px] w-full flex items-center text-white  ${
+            scrolled ? "xl:h-[116px] 2xl:h-[70px]" : "xl:h-[70px]"
+          }`}
+        >
           <div className="md:w-[340px] w-full left-class h-full flex items-center">
             {scrolled ? (
               <Link href="/" className="hidden xl:flex">
