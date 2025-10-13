@@ -90,97 +90,19 @@ export default function MyCarousel() {
 
   return (
     <>
-      <div className="relative group">
-        {!scrolled && (
-          <div className="flex h-[55px] bg-[rgba(0,0,0,0.5)] absolute top-[50px] lg:top-[160px] xl:top-[70px] z-10 w-full items-center justify-center text-[#ffffff]">
-            <ul className="hidden lg:flex justify-center items-center flex-wrap w-full gap-x-10 gap-y-[10px] text-[15px] font-medium">
-              <li className="">
-                <Link
-                  className={`font-medium uppercase text-[12px] text-white tracking-widest`}
-                  href="/"
-                >
-                  New Releases
-                </Link>
-              </li>
-
-              <li>
-                <Link
-                  className={`font-medium uppercase text-[12px] text-white tracking-widest`}
-                  href="/"
-                >
-                  mens
-                </Link>
-              </li>
-
-              <li>
-                <Link
-                  className={`font-medium uppercase text-[12px] text-white tracking-widest`}
-                  href="/"
-                >
-                  womens
-                </Link>
-              </li>
-
-              <li>
-                <Link
-                  className={`font-medium uppercase text-[12px] text-white tracking-widest`}
-                  href="/"
-                >
-                  Jewelery
-                </Link>
-              </li>
-
-              <li>
-                <Link
-                  className={`font-medium uppercase text-[12px] text-white tracking-widest`}
-                  href="/"
-                >
-                  accessories
-                </Link>
-              </li>
-
-              <li>
-                <Link
-                  className={`font-medium uppercase text-[12px] text-white tracking-widest`}
-                  href="/"
-                >
-                  blog
-                </Link>
-              </li>
-
-              <li>
-                <Link
-                  className={`font-medium uppercase text-[12px] text-white tracking-widest`}
-                  href="/"
-                >
-                  demo
-                </Link>
-              </li>
-
-              <li>
-                <Link
-                  className={`font-medium uppercase text-[12px] text-white tracking-widest`}
-                  href="/"
-                >
-                  my theme
-                </Link>
-              </li>
-            </ul>
-          </div>
-        )}
-        <Slider {...settings}>
-          <div className="">
+      <div className="relative group mb-0 pb-0">
+        <Slider {...settings} className="bg-transparent sm:bg-[#f4f4f4]">
+          <div className="mb-0 pb-0">
             <Image
               src="/images/hero-slider/slider1.jpg"
               alt="Slide 1"
-              height={600}
+              height={710}
               width={1920}
-              className="w-full object-cover"
             />
             <h3 className="text-[24px] block sm:hidden absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 lg:text-[40px] font-medium text-center mb-[10px] uppercase text-[#ffffff]">
               cosmopolis
             </h3>
-            <div className="max-w-[455px] w-full mx-auto h-[174px] relative sm:absolute sm:top-1/2 p-5 sm:lg:left-[21%] md:left-[4%] sm:-translate-y-1/2">
+            <div className="max-w-[455px] w-full mx-auto h-[174px] relative sm:absolute sm:top-1/2 p-5 lg:left-[21%] md:left-[4%] sm:-translate-y-1/2">
               <h3 className="text-[24px] hidden sm:block lg:text-[40px] font-medium text-center mb-[10px] uppercase text-[#ffffff]">
                 cosmopolis
               </h3>
@@ -199,14 +121,14 @@ export default function MyCarousel() {
             <Image
               src="/images/hero-slider/slider2.jpg"
               alt="Slide 1"
-              height={600}
+              height={700}
               width={1920}
               className="w-full object-cover"
             />
             <h3 className="text-[24px] block sm:hidden absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 lg:text-[40px] font-medium text-center mb-[10px] uppercase text-[#ffffff]">
               milancelos
             </h3>
-            <div className="max-w-[455px] w-full mx-auto h-[174px] relative sm:absolute sm:top-1/2 p-5 sm:lg:left-[21%] md:left-[4%] sm:-translate-y-1/2">
+            <div className="max-w-[455px] w-full mx-auto h-[174px] relative sm:absolute sm:top-1/2 p-5 lg:left-[21%] md:left-[4%] sm:-translate-y-1/2">
               <h3 className="text-[24px] hidden sm:block lg:text-[40px] font-medium text-center mb-[10px] uppercase text-[#ffffff]">
                 milancelos
               </h3>

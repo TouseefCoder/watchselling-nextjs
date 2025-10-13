@@ -154,7 +154,7 @@ const NewReleases = () => {
           className={`${styles.sliderContainer}`}
         >
           <div className="relative text-center text-[#232323]">
-            <div className="absolute top-0 left-0 w-full h-full p-[15px]">
+            <div className="absolute top-0 left-0 w-full h-full p-[15px] bg-transparent">
               <p className="pt-0 top-content text-end mb-[5px]">
                 <span className="mt-0 px-[7px] pt-[4px] pb-[3px] text-[12px] font-[400] text-[#ffffff] bg-[#0073bd]">
                   New
@@ -225,6 +225,7 @@ const NewReleases = () => {
                 </Link>
               </li>
             </ul>
+            <Link href="#">helo</Link>
           </div>
           <div className="relative text-center text-[#232323]">
             <div className="absolute top-0 left-0 w-full h-full p-[15px]">
